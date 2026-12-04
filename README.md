@@ -29,4 +29,5 @@ Website introducing the National Basketball Association
 ---
 
 ## Preview
+<img width="2559" height="1272" alt="introduction to NBA" src="https://github.com/user-attachments/assets/53df659a-60af-487d-aad4-9af5d402d078" />
 
